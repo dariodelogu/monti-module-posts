@@ -1,0 +1,29 @@
+{
+    "name": "dariodelogu/monti-module-posts",
+    "type": "library",
+    "description": "A module for manage monti posts",
+    "license": "Apache-2.0",
+    "require": {
+        "dariodelogu/monti-module-roles-and-permissions": "^1.0",
+        "league/commonmark": "^2.10.2",
+        "symfony/html-sanitizer": "^8.0",
+        "dariodelogu/monti-module-files": "^1.0",
+        "ext-dom": "*",
+        "ext-libxml": "*",
+        "dariodelogu/monti-module-admin": "^1.0",
+        "dariodelogu/monti-module-slugs": "^1.0",
+        "dariodelogu/monti-module-users": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "\\App\\Modules\\Posts\\": "src/"
+        }
+    },
+    "extra": {
+        "monti-framework": {
+            "providers": [
+                "App\\Modules\\Posts\\Bootstrap"
+            ]
+        }
+    }
+}
